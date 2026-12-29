@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --kleur-tekst: #222222;
+  --kleur-grijs: #8C8782;
+  --kleur-fotovlak: #F2EFEB;
+  --kleur-lijn: #E6E2DD;
+  --kleur-achtergrond: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #222222;
+  background-color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6E2DD;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8C8782;
+}
+
+main { padding-top: env(safe-area-inset-top); }
+.geen-balk { scrollbar-width: none; }
+.geen-balk::-webkit-scrollbar { display: none; }
+/* onder 16px zoomt een iPhone in zodra je een veld aantikt */
+@media (max-width: 767px) { input, select, textarea { font-size: 16px !important; } }
